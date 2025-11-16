@@ -1,0 +1,88 @@
+/* Dynamic Translate Admin Styles */
+
+.dt-settings-container {
+    display: grid;
+    grid-template-columns: 1fr 350px;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.dt-card {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.dt-card h2,
+.dt-card h3 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.dt-settings-sidebar .dt-card {
+    margin-bottom: 15px;
+}
+
+.dt-stats-list,
+.dt-links-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.dt-stats-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f1;
+}
+
+.dt-stats-list li:last-child {
+    border-bottom: none;
+}
+
+.dt-links-list li {
+    padding: 8px 0;
+}
+
+.dt-links-list a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #2271b1;
+}
+
+.dt-links-list a:hover {
+    color: #135e96;
+}
+
+.dt-links-list .dashicons {
+    margin-right: 8px;
+}
+
+#api-test-result {
+    margin-left: 10px;
+    font-weight: 600;
+}
+
+#api-test-result.success {
+    color: #00a32a;
+}
+
+#api-test-result.error {
+    color: #d63638;
+}
+
+.dt-loading .spinner {
+    float: none;
+    margin: 0;
+}
+
+@media screen and (max-width: 1200px) {
+    .dt-settings-container {
+        grid-template-columns: 1fr;
+    }
+}
+
